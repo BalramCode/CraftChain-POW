@@ -23,22 +23,25 @@ const ritumam = "https://res.cloudinary.com/ddptxvwrj/image/upload/v1793352658/a
 const psy = "https://res.cloudinary.com/ddptxvwrj/image/upload/v1793352654/0eff2d4c-e7e9-4557-896e-2f15462376f4.png";
 const cdmo = "https://res.cloudinary.com/ddptxvwrj/image/upload/v1793352500/f8a349ad-ccd3-43f4-956c-0872f0e1b953.png";
 const minatiDash = "https://res.cloudinary.com/ddptxvwrj/image/upload/v1793352470/4cabdbaa-b886-4463-bf41-9317d8156787.png";
+const textile = "https://res.cloudinary.com/ddptxvwrj/image/upload/v1795780873/3f5c6023-b115-4529-bede-fee5c9d97328.png";
+const padmashree = "https://res.cloudinary.com/ddptxvwrj/image/upload/v1795782987/89ca9a6e-5c04-4dff-acf7-b1e134140aef.png";
+const boyanika = "/image copy 3.png";
 
 export const stakeholders = [
   {
     id: 'bureaucrats',
     title: 'Government Officials',
-    subtitle: 'District Administration & Textile Industry Leadership — Odisha',
+    subtitle: 'Collector and District Magistrate, Kalahandi',
     officials: [
       {
         id: 'collector',
-        title: 'District Collector – Kalahandi',
+        title: 'Shri Sachin Pawar, IAS',
         designation: 'District Magistrate & Collector',
         department: 'District Administration, Kalahandi',
         location: 'Government Perspective',
         heading: 'Potential Perspective on CraftChain:',
         description:
-          'CraftChain proposes a blockchain-powered traceability ecosystem for Odisha handicrafts, enabling greater transparency in the journey of traditional products from artisan to consumer. From a district administration perspective, such a platform could potentially strengthen the visibility of local artisans, preserve regional craft identities, and support rural economic development.\n\nWith appropriate institutional partnerships, the initiative could contribute to protecting Odisha’s traditional handicraft heritage while creating opportunities for artisans to participate in more transparent and accessible markets.',
+          'CraftChain has significant potential to transform India’s traditional handicraft ecosystem by connecting local artisans with wider markets through technology and transparency. Although currently at the prototype stage, its vision of preserving cultural heritage, ensuring product authenticity, and improving artisan livelihoods is promising. With effective implementation, it could become a valuable initiative for inclusive rural development.',
         observations: [
           'Could strengthen the visibility of traditional artisans and local crafts',
           'Could support rural economic development and artisan livelihoods',
@@ -51,10 +54,10 @@ export const stakeholders = [
         title: 'Chief Development Officer, Zilla Parishad – Kalahandi',
         designation: 'CDO-cum-EO, Zilla Parishad',
         department: 'Panchayati Raj & Drinking Water Department',
-        location: 'Rural Development Perspective',
+        location: 'Shri Soumya Ranjan Pradhan, IAS',
         heading: 'Potential Perspective on CraftChain:',
         description:
-          'CraftChain explores how digital technology and blockchain-based product traceability can support traditional artisan communities. By connecting artisans, producer groups, cooperatives, and buyers through a transparent digital ecosystem, the platform could potentially improve market visibility and create new economic opportunities.\n\nIts broader development potential lies in supporting rural entrepreneurship, strengthening artisan-led enterprises, and helping traditional crafts reach wider markets through digital infrastructure.',
+          'CraftChain demonstrates promising potential to emerge as a nationally scalable platform for empowering traditional artisans and preserving India"s diverse handicraft heritage. Its innovative approach to digital traceability, market connectivity, and artisan recognition addresses critical challenges in the handicraft sector. With successful pilot implementation and strategic partnerships, it could create substantial socioeconomic impact across India.',
         observations: [
           'Could strengthen rural artisan entrepreneurship',
           'Could improve market connectivity for traditional craft communities',
@@ -62,21 +65,7 @@ export const stakeholders = [
         ],
         images: [cdo],
       },
-      {
-        id: 'cdmo',
-        title: 'Chief District Medical Officer – Kalahandi',
-        designation: 'Chief District Medical & Public Health Officer',
-        department: 'Health & Family Welfare Department',
-        location: '—',
-        heading: 'Not a relevant stakeholder for CraftChain',
-        description:
-          'This stakeholder should be replaced with an official from the Directorate of Textiles, Directorate of Handicrafts, or another relevant government institution working in the handloom and handicraft sector.',
-        observations: [
-          'Recommended replacement: District-level textile or handicraft official',
-          'Relevant focus: Artisan welfare, craft preservation, and market development',
-        ],
-        images: [cdmo],
-      },
+
     ],
   },
 
@@ -100,14 +89,14 @@ export const stakeholders = [
           'Identifying opportunities for digital product traceability',
           'Exploring technology-driven authentication of handloom products',
         ],
-        images: [minatiDash],
+        images: [textile],
       },
     ],
   },
 
   {
     id: 'cooperative-society',
-    title: 'Cooperative Society',
+    title: 'Boyanika',
     subtitle: 'Boyanika — Odisha State Handloom Weavers Cooperative Society',
     eyebrow: 'Institutional Perspective — Fieldwork Consultation',
     profiles: [
@@ -129,7 +118,7 @@ export const stakeholders = [
           'Exploring transparent product origin and authenticity verification',
           'Improving artisan recognition and consumer confidence',
         ],
-        images: [parent1],
+        images: [boyanika],
       },
     ],
   },
@@ -140,7 +129,7 @@ export const stakeholders = [
     subtitle: 'Community-Based Organizations & Artisan Development',
     eyebrow: 'Social Impact Perspective',
     heading: 'Potential Perspective from an NGO Partner:',
-    location: 'Kalahandi, Odisha',
+    location: 'DAPTA - BHAWANIPATNA',
     description:
       'Our interaction with DAPTA NGO helped us understand the importance of community participation and grassroots engagement in preserving traditional livelihoods. The discussion highlighted the challenges faced by artisan communities, including limited market exposure, lack of digital access, and difficulties in establishing product recognition.\n\nCraftChain aims to create a technology-enabled ecosystem that connects artisans with institutions, buyers, and consumers while strengthening the economic and cultural value of traditional craftsmanship.',
     observations: [
@@ -175,7 +164,7 @@ export const stakeholders = [
           'Using blockchain to establish verifiable product origin and authenticity',
           'Connecting traditional craftsmanship with technology-driven markets',
         ],
-        images: [daptasanjeeb, daptabalram],
+        images: [padmashree],
       },
     ],
   },
