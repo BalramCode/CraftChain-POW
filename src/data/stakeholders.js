@@ -25,7 +25,8 @@ const cdmo = "https://res.cloudinary.com/ddptxvwrj/image/upload/v1793352500/f8a3
 const minatiDash = "https://res.cloudinary.com/ddptxvwrj/image/upload/v1793352470/4cabdbaa-b886-4463-bf41-9317d8156787.png";
 const textile = "https://res.cloudinary.com/ddptxvwrj/image/upload/v1795780873/3f5c6023-b115-4529-bede-fee5c9d97328.png";
 const padmashree = "https://res.cloudinary.com/ddptxvwrj/image/upload/v1795782987/89ca9a6e-5c04-4dff-acf7-b1e134140aef.png";
-const boyanika = "/image copy 3.png";
+const boyanika = "https://res.cloudinary.com/ddptxvwrj/image/upload/v1795964065/2f84c853-0e7c-4f3b-9ec6-bf75d49feb93.png";
+const koraput_artist = "https://res.cloudinary.com/ddptxvwrj/image/upload/v1795783029/e7142c51-3b64-4aab-95a5-ace6dfabce85.png";
 
 export const stakeholders = [
   {
@@ -93,6 +94,7 @@ export const stakeholders = [
       },
     ],
   },
+
 
   {
     id: 'cooperative-society',
@@ -164,8 +166,9 @@ export const stakeholders = [
           'Using blockchain to establish verifiable product origin and authenticity',
           'Connecting traditional craftsmanship with technology-driven markets',
         ],
-        images: [padmashree],
+        images: [padmashree, koraput_artist],
       },
     ],
   },
+
 ];

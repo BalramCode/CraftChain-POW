@@ -68,10 +68,10 @@ export default function ProfileSequenceSection({ stakeholder, isActive }) {
 
   const getItemTitle = (item) => {
     if (item.title) return item.title;
-    if (item.heading && item.heading !== 'Potential Perspective on Lumina:') {
+    if (item.heading && item.heading !== 'Potential Perspective on CraftChain:') {
       return item.heading.split(',')[0].split('-')[0].trim();
     }
-    return item.heading || 'Perspective on Lumina';
+    return item.heading || 'Perspective on CraftChain';
   };
 
   const getItemDesignation = (item) => {
@@ -87,10 +87,10 @@ export default function ProfileSequenceSection({ stakeholder, isActive }) {
 
   const getItemPerspectiveHeading = (item) => {
     if (item.perspectiveHeading) return item.perspectiveHeading;
-    if (item.heading && item.heading === 'Potential Perspective on Lumina:') {
+    if (item.heading && item.heading === 'Potential Perspective on CraftChain:') {
       return item.heading;
     }
-    return 'Potential Perspective on Lumina:';
+    return 'Potential Perspective on CraftChain:';
   };
 
   return (
