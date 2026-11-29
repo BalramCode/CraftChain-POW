@@ -852,6 +852,39 @@ body {
   transform: scale(1.02);
 }
 
+.sequence-photo-frame.sequence-photo-frame--multi {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  justify-content: center;
+  align-items: center;
+  gap: 0.75rem;
+  width: 100%;
+  max-height: none;
+  overflow: visible;
+  box-shadow: none;
+  border-radius: 0;
+}
+
+.sequence-photo-frame.sequence-photo-frame--multi .sequence-portrait-img {
+  flex: 0 1 auto;
+  min-width: 0;
+  max-width: calc(50% - 0.375rem);
+  max-height: 440px;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  box-shadow: 0 14px 34px rgba(0, 0, 0, 0.12), 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.sequence-single-card:hover .sequence-photo-frame.sequence-photo-frame--multi {
+  box-shadow: none;
+}
+
+.sequence-photo-frame.sequence-photo-frame--multi .sequence-photo-tag {
+  z-index: 2;
+}
+
 .sequence-photo-tag,
 .bureaucrat-photo-tag {
   position: absolute;
@@ -979,6 +1012,16 @@ body {
     max-height: 280px;
     height: auto;
     width: auto;
+  }
+
+  .sequence-photo-frame.sequence-photo-frame--multi {
+    flex-direction: column;
+    max-height: none;
+  }
+
+  .sequence-photo-frame.sequence-photo-frame--multi .sequence-portrait-img {
+    max-width: 100%;
+    max-height: 280px;
   }
 
   .sequence-profile-section,

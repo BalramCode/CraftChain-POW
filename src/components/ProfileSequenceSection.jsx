@@ -194,16 +194,27 @@ export default function ProfileSequenceSection({ stakeholder, isActive }) {
 
                   {/* Right Column: Enlarged Photograph & Framing */}
                   <div className="sequence-card-photo-panel">
-                    <div className="sequence-photo-frame">
-                      {item.images && item.images.length > 0 && (
-                        <img
-                          src={item.images[0]}
-                          alt={getItemTitle(item)}
-                          className="sequence-portrait-img"
-                          style={item.imagePosition ? { objectPosition: item.imagePosition } : undefined}
-                          loading={index === 0 ? 'eager' : 'lazy'}
-                        />
-                      )}
+                    <div
+                      className={`sequence-photo-frame ${
+                        item.images && item.images.length > 1 ? 'sequence-photo-frame--multi' : ''
+                      }`}
+                    >
+                      {item.images &&
+                        item.images.length > 0 &&
+                        item.images.map((imgSrc, imgIdx) => (
+                          <img
+                            key={imgIdx}
+                            src={imgSrc}
+                            alt={
+                              item.images.length > 1
+                                ? `${getItemTitle(item)} (${imgIdx + 1})`
+                                : getItemTitle(item)
+                            }
+                            className="sequence-portrait-img"
+                            style={item.imagePosition ? { objectPosition: item.imagePosition } : undefined}
+                            loading={index === 0 ? 'eager' : 'lazy'}
+                          />
+                        ))}
                       <div className="sequence-photo-tag">
                         {item.tag || (isBureaucrats ? 'District Headquarters • Kalahandi' : 'Fieldwork Consultation • Kalahandi')}
                       </div>
