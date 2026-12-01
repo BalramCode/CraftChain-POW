@@ -88,9 +88,12 @@ export default function ProfileSequenceSection({ stakeholder, isActive }) {
   const getItemPerspectiveHeading = (item) => {
     if (item.perspectiveHeading) return item.perspectiveHeading;
     if (item.heading && item.heading === 'Potential Perspective on CraftChain:') {
+      return isBureaucrats ? item.heading : null;
+    }
+    if (item.heading && item.heading !== item.title) {
       return item.heading;
     }
-    return 'Potential Perspective on CraftChain:';
+    return isBureaucrats ? 'Potential Perspective on CraftChain:' : null;
   };
 
   return (
@@ -170,9 +173,11 @@ export default function ProfileSequenceSection({ stakeholder, isActive }) {
                     <div className="sequence-card-divider" />
 
                     <div className="sequence-perspective-box">
-                      <h3 className="sequence-heading-label">
-                        {getItemPerspectiveHeading(item)}
-                      </h3>
+                      {getItemPerspectiveHeading(item) && (
+                        <h3 className="sequence-heading-label">
+                          {getItemPerspectiveHeading(item)}
+                        </h3>
+                      )}
                       <div className="sequence-description-text">
                         {item.description.split('\n\n').map((para, pIdx) => {
                           const isQuote = para.trim().startsWith('“') || para.trim().startsWith('"');
